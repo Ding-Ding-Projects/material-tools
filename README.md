@@ -182,3 +182,9 @@ GitHub Actions builds, packages, publishes, and attaches evidence; it does not r
 ## License and upstream
 
 Material Tools is licensed under the [MIT License](LICENSE). WinUtil is an independent MIT-licensed upstream project; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No upstream source has been copied into this foundation commit.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
